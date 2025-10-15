@@ -76,7 +76,7 @@ An S3 bucket was successfully created, versioning was enabled, and files can now
 ---
 
 ## Author
-**Name:** Gokula Krishnan K  
+**Name:** SURYA B 
 **Course:** MCA – MCET College  
 
 ---
